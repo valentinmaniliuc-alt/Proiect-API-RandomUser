@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generator Utilizator Detaliat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <h1>Profil Utilizator API</h1>
+        
+        <div class="profile-header">
+            <img id="user-avatar" src="https://via.placeholder.com/150" alt="Avatar Utilizator">
+        </div>
+
+        <div class="table-container">
+            <table id="details-table">
+                <thead>
+                    <tr>
+                        <th colspan="2">Informații Tehnice</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Gen:</strong></td>
+                        <td id="cell-gender">-</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Locație (Oraș):</strong></td>
+                        <td id="cell-location">-</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Telefon:</strong></td>
+                        <td id="cell-phone">-</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Naționalitate:</strong></td>
+                        <td id="cell-nat">-</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <button id="btn-refresh">Generează Utilizator Detaliat</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
